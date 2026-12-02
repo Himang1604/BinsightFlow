@@ -2,7 +2,7 @@
 
 **Business Analytics Platform with AI-Assisted Insights**
 
-[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen.svg)](https://binsightflow.streamlit.app/)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen.svg)]([https://binsightflow.streamlit.app/](https://binsightflow-3eytwb2z28lqpdspgprfao.streamlit.app/))
 [![GitHub Repo](https://img.shields.io/badge/GitHub-Repository-blue.svg)](https://github.com/Himang1604/BinsightFlow)
 
 ## Overview
@@ -25,7 +25,7 @@ If you'd like to review the final output without running the application, you ca
 
 📥 **Download Sample Analytics Report**
 
-➡️ **[View Sample Report (PDF)](https://drive.google.com/file/d/1NpsNHkWJ6f_OBzthuKtYHC5BuXEa7GVc/view?usp=sharing)**
+➡️ **[View Sample Report (PDF)](https://drive.google.com/file/d/1Wqwc3Pv1vSMr5dpkI_IXe8_SBIWm4Op9/view?usp=sharing)**
 
 > The report was generated using the sample dataset provided in this repository and demonstrates the structure, analytics, charts, and AI-generated executive summary produced by BinsightFlow.
 
