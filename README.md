@@ -157,3 +157,4 @@ streamlit run app.py
 
 - **GitHub:** [Himang1604](https://github.com/Himang1604)
 - **LinkedIn:** [Himang Sahu](https://www.linkedin.com/in/himang-sahu-b9152633a)
+- **WEB_APP LINK:** (https://binsightflow-3eytwb2z28lqpdspgprfao.streamlit.app/).
