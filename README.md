@@ -2,9 +2,6 @@
 
 **Business Analytics Platform with AI-Assisted Insights**
 
-[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen.svg)]([https://binsightflow.streamlit.app/](https://binsightflow-3eytwb2z28lqpdspgprfao.streamlit.app/))
-[![GitHub Repo](https://img.shields.io/badge/GitHub-Repository-blue.svg)](https://github.com/Himang1604/BinsightFlow)
-
 ## Overview
 
 BinsightFlow is a lightweight, zero-configuration business analytics platform designed to transform raw tabular data into actionable insights instantly. It empowers business analysts, product managers, and decision-makers to upload CSV datasets, visualize key performance indicators (KPIs), analyze trends, and engage in natural language querying powered by AI—all without writing a single line of SQL or configuring a database.
